@@ -1,0 +1,12 @@
+# Install the CUDA build of PyTorch and the backbone dependencies first.
+torch==2.9.1
+torchvision==0.24.1
+transformers==4.56.0
+diffusers==0.31.0
+omegaconf==2.3.0
+einops==0.8.2
+imageio
+imageio-ffmpeg
+# ARL2 CUDA operator: flash-linear-attention==0.5.1
+# Causal Forcing CUDA attention: flash-attn==2.8.3.post1
+# For arr-score, install the official VBench package and its metric weights.

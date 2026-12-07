@@ -1,0 +1,768 @@
+{
+  "layers": [
+    {
+      "layer": 0,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6349417517582575,
+        "background_consistency": 0.9567517598470051,
+        "imaging_quality": 0.6867890306166661,
+        "motion_smoothness": 0.9613308124426098,
+        "subject_consistency": 0.9392984433099628
+      },
+      "skip": {
+        "aesthetic_quality": 0.2974333018064499,
+        "background_consistency": 0.9167421976725261,
+        "imaging_quality": 0.5461446997560101,
+        "motion_smoothness": 0.9438275266024768,
+        "subject_consistency": 0.7999557005396735
+      }
+    },
+    {
+      "layer": 1,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6528537025054296,
+        "background_consistency": 0.959740702311198,
+        "imaging_quality": 0.6940432282043583,
+        "motion_smoothness": 0.9725592065087364,
+        "subject_consistency": 0.9450869941773514
+      },
+      "skip": {
+        "aesthetic_quality": 0.6122269332408905,
+        "background_consistency": 0.9320154825846355,
+        "imaging_quality": 0.6701857306241008,
+        "motion_smoothness": 0.9770409219975272,
+        "subject_consistency": 0.8922933585786571
+      }
+    },
+    {
+      "layer": 2,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6370823780695597,
+        "background_consistency": 0.95760498046875,
+        "imaging_quality": 0.6903841842447288,
+        "motion_smoothness": 0.9623929494571489,
+        "subject_consistency": 0.9420133881270886
+      },
+      "skip": {
+        "aesthetic_quality": 0.5951630473136902,
+        "background_consistency": 0.9352071126302084,
+        "imaging_quality": 0.7004996631763599,
+        "motion_smoothness": 0.969887734877438,
+        "subject_consistency": 0.9237734856083989
+      }
+    },
+    {
+      "layer": 3,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6344803422689438,
+        "background_consistency": 0.9569976806640624,
+        "imaging_quality": 0.6887969473065662,
+        "motion_smoothness": 0.9605938598844208,
+        "subject_consistency": 0.9421044402755797
+      },
+      "skip": {
+        "aesthetic_quality": 0.61068823436896,
+        "background_consistency": 0.94478759765625,
+        "imaging_quality": 0.7001966111061505,
+        "motion_smoothness": 0.9727179818523908,
+        "subject_consistency": 0.9297719375696033
+      }
+    },
+    {
+      "layer": 4,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.637318621079127,
+        "background_consistency": 0.9554293314615885,
+        "imaging_quality": 0.6926773108180168,
+        "motion_smoothness": 0.9618453800454366,
+        "subject_consistency": 0.941332267333443
+      },
+      "skip": {
+        "aesthetic_quality": 0.5940338298678398,
+        "background_consistency": 0.9441706339518229,
+        "imaging_quality": 0.6446312658875076,
+        "motion_smoothness": 0.9602615191386829,
+        "subject_consistency": 0.9073603343839447
+      }
+    },
+    {
+      "layer": 5,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6410327951113383,
+        "background_consistency": 0.9578638712565105,
+        "imaging_quality": 0.6910303677452935,
+        "motion_smoothness": 0.9607315055191248,
+        "subject_consistency": 0.9423027010944982
+      },
+      "skip": {
+        "aesthetic_quality": 0.6251914699872335,
+        "background_consistency": 0.952850087483724,
+        "imaging_quality": 0.6865549226062289,
+        "motion_smoothness": 0.9701744288001325,
+        "subject_consistency": 0.9434918187558651
+      }
+    },
+    {
+      "layer": 6,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6405142694711685,
+        "background_consistency": 0.9590476989746094,
+        "imaging_quality": 0.6869781511016343,
+        "motion_smoothness": 0.9584074036636724,
+        "subject_consistency": 0.9464679757754008
+      },
+      "skip": {
+        "aesthetic_quality": 0.5916454841693243,
+        "background_consistency": 0.9291259765625001,
+        "imaging_quality": 0.6540868932425731,
+        "motion_smoothness": 0.9543772238604643,
+        "subject_consistency": 0.8953765770963704
+      }
+    },
+    {
+      "layer": 7,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6353660623232523,
+        "background_consistency": 0.9577257792154947,
+        "imaging_quality": 0.6801622380150688,
+        "motion_smoothness": 0.9589129198084038,
+        "subject_consistency": 0.9405281698641678
+      },
+      "skip": {
+        "aesthetic_quality": 0.5856831520795822,
+        "background_consistency": 0.9333511352539062,
+        "imaging_quality": 0.6733797819035533,
+        "motion_smoothness": 0.9552982486098127,
+        "subject_consistency": 0.908625670382753
+      }
+    },
+    {
+      "layer": 8,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6408991018931071,
+        "background_consistency": 0.9603113810221354,
+        "imaging_quality": 0.6915813412293486,
+        "motion_smoothness": 0.9641793057140334,
+        "subject_consistency": 0.9446459714633724
+      },
+      "skip": {
+        "aesthetic_quality": 0.6261633634567261,
+        "background_consistency": 0.9615155537923177,
+        "imaging_quality": 0.6969492046921341,
+        "motion_smoothness": 0.9666264031573611,
+        "subject_consistency": 0.9490755239035934
+      }
+    },
+    {
+      "layer": 9,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6390024175246557,
+        "background_consistency": 0.9576568603515625,
+        "imaging_quality": 0.6929140963377777,
+        "motion_smoothness": 0.9610768274650661,
+        "subject_consistency": 0.9414958561149737
+      },
+      "skip": {
+        "aesthetic_quality": 0.5964585368831953,
+        "background_consistency": 0.9361981709798176,
+        "imaging_quality": 0.7007597937996005,
+        "motion_smoothness": 0.9597931450396887,
+        "subject_consistency": 0.91436851718463
+      }
+    },
+    {
+      "layer": 10,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6395842830340067,
+        "background_consistency": 0.9593185424804688,
+        "imaging_quality": 0.6920427529213361,
+        "motion_smoothness": 0.9604070140560954,
+        "subject_consistency": 0.9425493215831618
+      },
+      "skip": {
+        "aesthetic_quality": 0.6273998767137527,
+        "background_consistency": 0.9480890909830729,
+        "imaging_quality": 0.6936808068860215,
+        "motion_smoothness": 0.9653861976207138,
+        "subject_consistency": 0.9373751105119785
+      }
+    },
+    {
+      "layer": 11,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.644228458404541,
+        "background_consistency": 0.9586764017740886,
+        "imaging_quality": 0.6916016446023322,
+        "motion_smoothness": 0.9610781081497826,
+        "subject_consistency": 0.9450223525365193
+      },
+      "skip": {
+        "aesthetic_quality": 0.6007145345211029,
+        "background_consistency": 0.9470273335774739,
+        "imaging_quality": 0.709153807447771,
+        "motion_smoothness": 0.9593763133690921,
+        "subject_consistency": 0.934057172589625
+      }
+    },
+    {
+      "layer": 12,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6408936927715937,
+        "background_consistency": 0.9594561258951823,
+        "imaging_quality": 0.6932627752484608,
+        "motion_smoothness": 0.9621493817463606,
+        "subject_consistency": 0.9427608596471448
+      },
+      "skip": {
+        "aesthetic_quality": 0.6419245352347692,
+        "background_consistency": 0.9685618082682291,
+        "imaging_quality": 0.7009188141057522,
+        "motion_smoothness": 0.973701275765353,
+        "subject_consistency": 0.9632363419358928
+      }
+    },
+    {
+      "layer": 13,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6391100039084753,
+        "background_consistency": 0.9582260131835937,
+        "imaging_quality": 0.6897268320797892,
+        "motion_smoothness": 0.9614210069103485,
+        "subject_consistency": 0.9468173231929541
+      },
+      "skip": {
+        "aesthetic_quality": 0.5562432731191317,
+        "background_consistency": 0.931094741821289,
+        "imaging_quality": 0.7041661650261272,
+        "motion_smoothness": 0.956148208682094,
+        "subject_consistency": 0.8963028554804623
+      }
+    },
+    {
+      "layer": 14,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6416057248910269,
+        "background_consistency": 0.9589373270670573,
+        "imaging_quality": 0.6948018193343048,
+        "motion_smoothness": 0.9597468978006423,
+        "subject_consistency": 0.9426101731446882
+      },
+      "skip": {
+        "aesthetic_quality": 0.5962836618224779,
+        "background_consistency": 0.9475301106770834,
+        "imaging_quality": 0.7176564346125097,
+        "motion_smoothness": 0.9654139203267166,
+        "subject_consistency": 0.9456434370018542
+      }
+    },
+    {
+      "layer": 15,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6374801049629847,
+        "background_consistency": 0.9578725179036458,
+        "imaging_quality": 0.6886074190571475,
+        "motion_smoothness": 0.9586540732669548,
+        "subject_consistency": 0.9372263599963238
+      },
+      "skip": {
+        "aesthetic_quality": 0.4304078569014867,
+        "background_consistency": 0.9010581970214844,
+        "imaging_quality": 0.6420582158869677,
+        "motion_smoothness": 0.946593289452394,
+        "subject_consistency": 0.8353159313711028
+      }
+    },
+    {
+      "layer": 16,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.641236404577891,
+        "background_consistency": 0.9577540079752604,
+        "imaging_quality": 0.6941503959624366,
+        "motion_smoothness": 0.9589554032844164,
+        "subject_consistency": 0.9418706927758952
+      },
+      "skip": {
+        "aesthetic_quality": 0.6480009953180949,
+        "background_consistency": 0.949091084798177,
+        "imaging_quality": 0.707749064488666,
+        "motion_smoothness": 0.9738928526519337,
+        "subject_consistency": 0.9366401738176743
+      }
+    },
+    {
+      "layer": 17,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6395028680562973,
+        "background_consistency": 0.9573966979980469,
+        "imaging_quality": 0.685231346671964,
+        "motion_smoothness": 0.9600256835296497,
+        "subject_consistency": 0.9402732844464481
+      },
+      "skip": {
+        "aesthetic_quality": 0.6068508426348368,
+        "background_consistency": 0.9445594787597656,
+        "imaging_quality": 0.6633558851406898,
+        "motion_smoothness": 0.9568397247278653,
+        "subject_consistency": 0.9174887138729294
+      }
+    },
+    {
+      "layer": 18,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.638230507572492,
+        "background_consistency": 0.9543347676595052,
+        "imaging_quality": 0.6928545516214254,
+        "motion_smoothness": 0.9599583359587213,
+        "subject_consistency": 0.9353401918585101
+      },
+      "skip": {
+        "aesthetic_quality": 0.44130001962184906,
+        "background_consistency": 0.8916379292805989,
+        "imaging_quality": 0.520117841237857,
+        "motion_smoothness": 0.9503952339606659,
+        "subject_consistency": 0.7835394953455155
+      }
+    },
+    {
+      "layer": 19,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6385484039783478,
+        "background_consistency": 0.9578201293945313,
+        "imaging_quality": 0.6947335340947282,
+        "motion_smoothness": 0.9589611151808035,
+        "subject_consistency": 0.9408328955061734
+      },
+      "skip": {
+        "aesthetic_quality": 0.6171450316905975,
+        "background_consistency": 0.9556007385253906,
+        "imaging_quality": 0.7095874238504795,
+        "motion_smoothness": 0.9711308850492487,
+        "subject_consistency": 0.9425555950341126
+      }
+    },
+    {
+      "layer": 20,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6379727174838384,
+        "background_consistency": 0.9592231750488281,
+        "imaging_quality": 0.6911836878066201,
+        "motion_smoothness": 0.9598921084533183,
+        "subject_consistency": 0.9427817945368587
+      },
+      "skip": {
+        "aesthetic_quality": 0.6116853008667628,
+        "background_consistency": 0.9171394348144531,
+        "imaging_quality": 0.5709126318236928,
+        "motion_smoothness": 0.9625174855067673,
+        "subject_consistency": 0.8786559451837093
+      }
+    },
+    {
+      "layer": 21,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6388289878765742,
+        "background_consistency": 0.9573089599609376,
+        "imaging_quality": 0.6914157998120344,
+        "motion_smoothness": 0.9621979765255128,
+        "subject_consistency": 0.9403688346346218
+      },
+      "skip": {
+        "aesthetic_quality": 0.6205555101235708,
+        "background_consistency": 0.9499516805013021,
+        "imaging_quality": 0.6577329580675918,
+        "motion_smoothness": 0.9681723482244794,
+        "subject_consistency": 0.9305522886104881
+      }
+    },
+    {
+      "layer": 22,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6385439236958822,
+        "background_consistency": 0.9549486796061197,
+        "imaging_quality": 0.6952247805261808,
+        "motion_smoothness": 0.9585616058269485,
+        "subject_consistency": 0.9362521426441769
+      },
+      "skip": {
+        "aesthetic_quality": 0.593052327632904,
+        "background_consistency": 0.9399187723795572,
+        "imaging_quality": 0.6836266260578799,
+        "motion_smoothness": 0.9765291858244978,
+        "subject_consistency": 0.9312037554569542
+      }
+    },
+    {
+      "layer": 23,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6391348391771317,
+        "background_consistency": 0.9566980997721354,
+        "imaging_quality": 0.6868470068331117,
+        "motion_smoothness": 0.9641098818294456,
+        "subject_consistency": 0.9389828456565738
+      },
+      "skip": {
+        "aesthetic_quality": 0.5625324423114458,
+        "background_consistency": 0.9170827229817707,
+        "imaging_quality": 0.6556397894871088,
+        "motion_smoothness": 0.9577368920651583,
+        "subject_consistency": 0.8851785683538765
+      }
+    },
+    {
+      "layer": 24,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6396938115358353,
+        "background_consistency": 0.9575884501139322,
+        "imaging_quality": 0.688490413186972,
+        "motion_smoothness": 0.9603630486610822,
+        "subject_consistency": 0.9417003941411773
+      },
+      "skip": {
+        "aesthetic_quality": 0.631944884856542,
+        "background_consistency": 0.9483894348144531,
+        "imaging_quality": 0.6718570327366331,
+        "motion_smoothness": 0.976685455259188,
+        "subject_consistency": 0.9282991970578829
+      }
+    },
+    {
+      "layer": 25,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6351661880811056,
+        "background_consistency": 0.9517237345377604,
+        "imaging_quality": 0.6915951301825881,
+        "motion_smoothness": 0.959601295556005,
+        "subject_consistency": 0.9371901492898663
+      },
+      "skip": {
+        "aesthetic_quality": 0.6374112615982691,
+        "background_consistency": 0.9545600891113281,
+        "imaging_quality": 0.6363771232165427,
+        "motion_smoothness": 0.9881008775874188,
+        "subject_consistency": 0.9436589955662688
+      }
+    },
+    {
+      "layer": 26,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6345588018496832,
+        "background_consistency": 0.9555613199869791,
+        "imaging_quality": 0.6881662099940296,
+        "motion_smoothness": 0.9598321551410361,
+        "subject_consistency": 0.939023779720689
+      },
+      "skip": {
+        "aesthetic_quality": 0.5838399256269137,
+        "background_consistency": 0.9287724812825521,
+        "imaging_quality": 0.6668001882137095,
+        "motion_smoothness": 0.9753161349008086,
+        "subject_consistency": 0.9134307861328125
+      }
+    },
+    {
+      "layer": 27,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6370477974414825,
+        "background_consistency": 0.9566492716471354,
+        "imaging_quality": 0.6878783821765287,
+        "motion_smoothness": 0.9601251386136664,
+        "subject_consistency": 0.941712132934481
+      },
+      "skip": {
+        "aesthetic_quality": 0.5380012864867846,
+        "background_consistency": 0.9141398111979168,
+        "imaging_quality": 0.6155753171198652,
+        "motion_smoothness": 0.9623324545375542,
+        "subject_consistency": 0.8791035391545544
+      }
+    },
+    {
+      "layer": 28,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.6378245651721954,
+        "background_consistency": 0.9561604817708332,
+        "imaging_quality": 0.6910878456570976,
+        "motion_smoothness": 0.960694526663413,
+        "subject_consistency": 0.9398283590562642
+      },
+      "skip": {
+        "aesthetic_quality": 0.5356602594256401,
+        "background_consistency": 0.8989954630533855,
+        "imaging_quality": 0.5881666316711364,
+        "motion_smoothness": 0.9565866992102942,
+        "subject_consistency": 0.8534132721368223
+      }
+    },
+    {
+      "layer": 29,
+      "baseline": {
+        "aesthetic_quality": 0.6400619794925054,
+        "background_consistency": 0.955774434407552,
+        "imaging_quality": 0.6924224005412664,
+        "motion_smoothness": 0.9612739299204981,
+        "subject_consistency": 0.941363298955063
+      },
+      "replace": {
+        "aesthetic_quality": 0.638807937502861,
+        "background_consistency": 0.9548215230305989,
+        "imaging_quality": 0.6970871138867037,
+        "motion_smoothness": 0.9610384179024675,
+        "subject_consistency": 0.943757301568985
+      },
+      "skip": {
+        "aesthetic_quality": 0.5957213590542475,
+        "background_consistency": 0.9130805969238281,
+        "imaging_quality": 0.6281141477553442,
+        "motion_smoothness": 0.9701671271256233,
+        "subject_consistency": 0.8944912143827727
+      }
+    }
+  ],
+  "expected": {
+    "15": [
+      1,
+      4,
+      8,
+      9,
+      10,
+      11,
+      12,
+      14,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      29
+    ],
+    "23": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      18,
+      19,
+      20,
+      21,
+      22,
+      24,
+      25,
+      28,
+      29
+    ]
+  }
+}

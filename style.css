@@ -59,3 +59,5 @@ footer{border-top:1px solid var(--line);font-size:13px;color:var(--muted)}footer
 .modal-source {display:flex;align-items:baseline;gap:11px;flex-wrap:wrap}
 .modal-source button {padding:0;border:0;background:none;color:var(--deep);font-size:12px;text-decoration:underline;text-underline-offset:2px}
 .modal-source button[hidden] {display:none}
+
+.paper-status{color:var(--muted);font-size:14px}
