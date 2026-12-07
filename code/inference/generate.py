@@ -28,7 +28,7 @@ def selected_layers(payload, num_blocks):
     return layers
 
 
-def load_pipeline(wan_dir, teacher, checkpoint, *, fused=False):
+def load_pipeline(wan_dir, teacher, checkpoint, *, fused=True):
     # cuBLAS reads this setting when CUDA is first initialized.
     os.environ["CUBLAS_WORKSPACE_CONFIG"] = ":4096:8"
     os.environ["ARL2_FRAME_GDN_VARIANT"] = "vdn"
@@ -165,7 +165,8 @@ def main():
     parser.add_argument(
         "--latent-frames", type=int, default=81, help="Multiple of 3 (81 yields 321 decoded frames)"
     )
-    parser.add_argument("--fused", action="store_true", help=argparse.SUPPRESS)
+    parser.add_argument("--fused", action="store_true", default=True, help=argparse.SUPPRESS)
+    parser.add_argument("--no-fused", dest="fused", action="store_false", help=argparse.SUPPRESS)
     parser.add_argument("--output", type=Path, required=True)
     args = parser.parse_args()
     if not args.prompt.strip():
