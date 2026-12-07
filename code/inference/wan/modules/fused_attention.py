@@ -8,8 +8,8 @@ import math
 import torch
 import torch.nn.functional as F
 
+from . import _ops
 from .hybrid_attention import HybridBlockAttention
-from .triton_ops import fused_output, fused_rope, fused_system, fused_weighted
 
 
 class FusedHybridBlockAttention(HybridBlockAttention):
@@ -46,7 +46,7 @@ class FusedHybridBlockAttention(HybridBlockAttention):
         beta = beta.reshape(B, frames, frame_seqlen, H)
         fuse = not self.training and not torch.is_grad_enabled() and self.frame_gdn_variant == "vdn"
         if fuse:
-            k, weighted_k, weighted_v = fused_weighted(k, v, beta.reshape(B, L, H))
+            k, weighted_k, weighted_v = _ops.weight_kv(k, v, beta.reshape(B, L, H))
             weighted_k = weighted_k.reshape(B, frames, frame_seqlen, H, D)
             weighted_v = weighted_v.reshape(B, frames, frame_seqlen, H, D)
         k = k.float().reshape(B, frames, frame_seqlen, H, D)
@@ -94,7 +94,7 @@ class FusedHybridBlockAttention(HybridBlockAttention):
             gram = torch.stack([s["gram"].float() for s in statistics], dim=0).sum(dim=0)
             write = torch.stack([s["write"].float() for s in statistics], dim=0).sum(dim=0)
             if not self.training and not torch.is_grad_enabled():
-                matrix, rhs = fused_system(gram, write, alpha, state)
+                matrix, rhs = _ops.build_write_system(gram, write, alpha, state)
             else:
                 eye = torch.eye(state.shape[-2], device=state.device, dtype=torch.float32)
                 matrix = eye + 0.5 * (gram + gram.transpose(-1, -2))
@@ -252,8 +252,8 @@ class FusedHybridBlockAttention(HybridBlockAttention):
         if "frame_gdn_contract" not in cache and cache.get("gdn_state") is not None:
             raise RuntimeError("Legacy recurrent state cannot be imported into experimental context")
         csf = current_start // frame_seqlen
-        rq = fused_rope(q, grid_sizes, freqs, start_frame=csf).type_as(v)
-        rk = fused_rope(k, grid_sizes, freqs, start_frame=csf).type_as(v)
+        rq = _ops.apply_rotary(q, grid_sizes, freqs, start_frame=csf).type_as(v)
+        rk = _ops.apply_rotary(k, grid_sizes, freqs, start_frame=csf).type_as(v)
         old_k, old_v = cache.get("overlap_k"), cache.get("overlap_v")
         keys = rk if old_k is None else torch.cat((old_k, rk), dim=1)
         values = v if old_v is None else torch.cat((old_v, v), dim=1)
@@ -261,7 +261,7 @@ class FusedHybridBlockAttention(HybridBlockAttention):
             rq.transpose(1, 2), keys.transpose(1, 2), values.transpose(1, 2)
         ).transpose(1, 2)
         q_phi = self._apply_phi(self.phi_q, q_base)
-        q_gdn = fused_rope(q_phi, grid_sizes, freqs, start_frame=csf, normalize=True)
+        q_gdn = _ops.apply_rotary(q_phi, grid_sizes, freqs, start_frame=csf, normalize=True)
         state = cache.get("gdn_state")
         if state is None:
             state = torch.zeros(B, H, D, D, device=x.device, dtype=torch.float32)
@@ -270,7 +270,7 @@ class FusedHybridBlockAttention(HybridBlockAttention):
         # commits the new block. A caller must opt out of writes explicitly.
         if cache.get("update_state", True):
             k_phi = self._apply_phi(self.phi_k, k_base)
-            k_gdn = fused_rope(k_phi, grid_sizes, freqs, start_frame=csf, normalize=True)
+            k_gdn = _ops.apply_rotary(k_phi, grid_sizes, freqs, start_frame=csf, normalize=True)
             v_gdn = self._apply_phi(self.phi_v, v_base)
             pending = list(cache.get("pending_frame_writes", []))
             pending.extend(self._frame_write_statistics(x, k_gdn, v_gdn, frame_seqlen))
@@ -295,4 +295,4 @@ class FusedHybridBlockAttention(HybridBlockAttention):
                 cache["global_end_index"].fill_(current_start + L)
             else:
                 cache["global_end_index"] = torch.tensor(current_start + L, device=x.device)
-        return self.o(fused_output(intra, inter, self.gate_proj(x), self.scale).flatten(2))
+        return self.o(_ops.gated_output(intra, inter, self.gate_proj(x), self.scale).flatten(2))
