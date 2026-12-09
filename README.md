@@ -2,18 +2,27 @@
 <p align="center"><strong>Video Hybrid Attention (VHA)</strong></p>
 <p align="center">
   <a href="https://2en1th2.github.io/video-hybrid-attention/">Project Page</a> ·
+  <a href="https://arxiv.org/abs/2612.13428">Paper (arXiv)</a> ·
   <a href="https://2en1th2.github.io/video-hybrid-attention/#comparisons">Video Comparisons</a> ·
-  <a href="code/">Code</a> ·
-  Paper (arXiv soon)
+  <a href="code/">Code</a>
 </p>
+
+## Efficiency
+
+For a **921-frame video**, replacing 23 of the 30 attention layers cuts generation time from **573 to 268 seconds** and peak GPU memory from **89.4 to 43.2 GiB** compared with the Causal Forcing teacher.
+
+<picture>
+  <source media="(max-width: 900px)" srcset="assets/efficiency-mobile.svg">
+  <img src="assets/efficiency.svg" width="100%" alt="Layer selection is 4.19× faster with DLS. At 921 frames, VHA (75%) generates video 2.14× faster with 51.7% less peak GPU memory.">
+</picture>
+
+At a budget of 15 layers, 50-step DLS takes **58.14 minutes** to select layers, down from **243.83 minutes** with ARR. The memory plot sums peak usage across four GPUs. [Figure 1 in the paper](https://arxiv.org/html/2612.13428v1#S0.F1)
 
 ## Overview
 
 VHA uses two kinds of memory for autoregressive video generation. Each new chunk attends directly to its own frames and a short overlap with the previous chunk. When older frames leave this window, VHA writes their keys and values to a shared memory in a single solve. Discrete Layer Selection (DLS) learns which attention layers to replace by matching the teacher’s hidden states under a fixed layer budget.
 
 [![VHA and DLS method overview showing the local attention window, joint memory update and layer selection](assets/method.png)](assets/method.pdf)
-
-At 921 frames and 75% layer replacement, VHA generates video **2.14× faster** than the Causal Forcing teacher and uses **51.7% less peak memory**. In the layer-selection experiment, 50 steps of DLS took **58.14 minutes**, compared with **243.83 minutes** for ARR (**4.19× speedup**).
 
 ## Code release
 

@@ -1,17 +1,27 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#368345"><meta name="description" content="Video Hybrid Attention for efficient autoregressive video generation. Explore the method, synchronized comparisons, and generated videos."><title>VHA · Video Hybrid Attention</title><link rel="stylesheet" href="style.css"><script src="assets/cases.js" defer></script><script src="assets/curated.js" defer></script><script src="page.js" defer></script></head>
 <body><a class="skip" href="#main">Skip to content</a>
-<header><div class="wrap nav"><a class="brand" href="#main" aria-label="VHA home"><i aria-hidden="true"></i>VHA</a><nav aria-label="Sections"><a href="#overview">Overview</a><a href="#comparisons">Comparisons</a><a href="#gallery">Gallery</a></nav></div></header>
+<header><div class="wrap nav"><a class="brand" href="#main" aria-label="VHA home"><i aria-hidden="true"></i>VHA</a><nav aria-label="Sections"><a href="#efficiency">Efficiency</a><a href="#overview">Overview</a><a href="#comparisons">Comparisons</a><a href="#gallery">Gallery</a></nav></div></header>
 <main id="main">
 <section class="hero"><div class="wrap hero-inner"><div class="lead"><p class="identity">Video Hybrid Attention</p><p class="monogram" aria-hidden="true">VHA</p><h1>Improving Hybrid Attention for Efficient Autoregressive Video Generation</h1><div class="actions">
   <a class="button primary" href="https://github.com/2en1th2/video-hybrid-attention">Code</a>
-  <span class="paper-status">Paper · arXiv soon</span>
+  <a class="button" href="https://arxiv.org/abs/2612.13428">Paper (arXiv)</a>
 </div></div>
 <figure class="showcase">
   <video id="heroVideo" controls muted playsinline preload="metadata" poster="assets/vha-film.jpg" src="assets/vha-film.mp4" aria-label="VHA highlights film"></video>
 </figure>
 </div></section>
-<div class="wrap"><dl class="numbers"><div><dt>2.14<span>×</span></dt><dd>Generation speedup<small>vs. teacher · 921 frames</small></dd></div><div><dt>51.7<span>%</span></dt><dd>Lower peak memory<small>vs. teacher · 921 frames</small></dd></div><div><dt>4.19<span>×</span></dt><dd>Faster layer selection<small>DLS vs. ARR</small></dd></div></dl></div>
+<section class="wrap section efficiency" id="efficiency" aria-labelledby="efficiency-title">
+  <h2 id="efficiency-title">Efficiency</h2>
+  <p class="efficiency-lead">For a 921-frame video, VHA cuts generation time from <strong>573 to 268 seconds</strong> and peak GPU memory from <strong>89.4 to 43.2 GiB</strong> with 75% of attention layers replaced.</p>
+  <figure>
+    <picture>
+      <source media="(max-width: 900px)" srcset="assets/efficiency-mobile.svg">
+      <img src="assets/efficiency.svg" alt="DLS selects layers 4.19× faster than ARR. At 921 frames, VHA with 75% replacement is 2.14× faster and uses 51.7% less peak GPU memory than Causal Forcing.">
+    </picture>
+    <figcaption>Layer selection compares 50-step DLS with ARR at a budget of 15 layers. Generation and memory are measured against the Causal Forcing teacher. Memory is the sum of peak usage across four GPUs. <a href="https://arxiv.org/html/2612.13428v1#S0.F1">Figure 1 in the paper ↗</a></figcaption>
+  </figure>
+</section>
 <section class="wrap section" id="overview"><h2>Overview</h2><div class="ideas"><article><h3>Video Hybrid Attention</h3><p>Nearby frames attend to an overlapping window. As a group of frames leaves that window, a single linear solve writes their keys and values into a shared memory that later frames can read.</p></article><article><h3>Discrete Layer Selection</h3><p>With a fixed replacement budget, DLS chooses attention layers jointly by matching the teacher’s features across the network. The selected architecture is then distilled in three stages.</p></article></div><figure class="method"><a href="assets/method.pdf" target="_blank" rel="noopener" aria-label="Open method diagram as a vector PDF"><img src="assets/method.png" loading="lazy" alt="Overview of the VHA local attention and memory update, discrete layer selection, and distillation pipeline."></a><figcaption>Method overview <a href="assets/method.pdf" target="_blank" rel="noopener">View full size ↗</a></figcaption></figure></section>
 <section class="tint" id="comparisons"><div class="wrap section"><h2>Video comparisons</h2><p class="intro">Compare six methods on the same prompt. Each video plays all six outputs side by side.</p><div class="compare-layout"><div id="choices" class="choices" aria-label="Comparison scenes"></div><figure class="comparison"><video id="compVideo" controls playsinline muted loop preload="none" poster="assets/compare-p0272.jpg" src="assets/compare-p0272.mp4" aria-label="Car accelerating, six-method comparison"></video><figcaption id="compPrompt" aria-live="polite"></figcaption></figure></div></div></section>
 <section class="wrap section" id="gallery" aria-labelledby="gallery-title">
