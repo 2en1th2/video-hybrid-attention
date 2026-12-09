@@ -1,15 +1,26 @@
 <h1 align="center">Improving Hybrid Attention for Efficient<br>Autoregressive Video Generation</h1>
-<p align="center"><strong>Video Hybrid Attention (VHA)</strong></p>
 <p align="center">
-  <a href="https://2en1th2.github.io/video-hybrid-attention/">Project Page</a> ·
-  <a href="https://arxiv.org/abs/2612.13428">Paper (arXiv)</a> ·
-  <a href="https://2en1th2.github.io/video-hybrid-attention/#comparisons">Video Comparisons</a> ·
-  <a href="code/">Code</a>
+  Liuzhou&nbsp;Zhang<sup>*</sup> · Disen&nbsp;Lan<sup>*†</sup> · Harold&nbsp;Haodong&nbsp;Chen<sup>*</sup> · Yuanlei&nbsp;Wang · Jingwen&nbsp;Wu<br>
+  Kexu&nbsp;Cheng · Zhenhao&nbsp;Zhang · Haoqin&nbsp;Hong · Xinye&nbsp;Li · Harry&nbsp;Yang<sup>‡</sup>
 </p>
+<p align="center">
+  HKUST · FDU · SYSU · NJNU · UCAS · THU · USTC · CUHK<br>
+  <sub>* Equal contribution · † Project lead · ‡ Corresponding author</sub>
+</p>
+<h3 align="center">
+  <a href="https://arxiv.org/abs/2612.13428">arXiv:2612.13428</a> ·
+  <a href="https://2en1th2.github.io/video-hybrid-attention/">Project Website</a> ·
+  <a href="code/">Code</a> ·
+  <a href="#citation">BibTeX</a>
+</h3>
 
-## Efficiency
+**Video Hybrid Attention (VHA)** combines local attention with a compact memory of earlier frames. Discrete Layer Selection (DLS) learns which layers of a pretrained video generator can use this memory. With half the attention layers replaced, VHA preserves teacher-level quality on VBench Short and Long. [Watch the video comparisons](https://2en1th2.github.io/video-hybrid-attention/#comparisons).
 
-For a **921-frame video**, replacing 23 of the 30 attention layers cuts generation time from **573 to 268 seconds** and peak GPU memory from **89.4 to 43.2 GiB** compared with the Causal Forcing teacher.
+<a name="efficiency"></a>
+
+## 921 frames in 268 seconds
+
+The Causal Forcing teacher takes **573 seconds** to generate a video of the same length. Replacing 23 of its 30 attention layers with VHA gives a **2.14× speedup** and reduces peak GPU memory from **89.4 to 43.2 GiB**.
 
 <picture>
   <source media="(max-width: 900px)" srcset="assets/efficiency-mobile.svg">
@@ -18,15 +29,13 @@ For a **921-frame video**, replacing 23 of the 30 attention layers cuts generati
 
 At a budget of 15 layers, 50-step DLS takes **58.14 minutes** to select layers, down from **243.83 minutes** with ARR. The memory plot sums peak usage across four GPUs. [Figure 1 in the paper](https://arxiv.org/html/2612.13428v1#S0.F1)
 
-## Overview
+## How VHA works
 
 VHA uses two kinds of memory for autoregressive video generation. Each new chunk attends directly to its own frames and a short overlap with the previous chunk. When older frames leave this window, VHA writes their keys and values to a shared memory in a single solve. Discrete Layer Selection (DLS) learns which attention layers to replace by matching the teacher’s hidden states under a fixed layer budget.
 
 [![VHA and DLS method overview showing the local attention window, joint memory update and layer selection](assets/method.png)](assets/method.pdf)
 
-## Code release
-
-The training and inference code is public. Start with the guide for the task you want to run.
+## Training and inference
 
 | Task | Guide |
 | --- | --- |
@@ -35,6 +44,21 @@ The training and inference code is public. Start with the guide for the task you
 | Compare attention variants, run ARR or check streaming attention on CPU | [Attention and layer-selection experiments](code/training/README.md) |
 
 Training starts from the Wan 2.1 T2V 1.3B backbone and the chunkwise Causal Forcing teacher. The final distillation step writes the `stage2.pt` checkpoint used by the video generator. [Backbone and teacher downloads](code/inference/README.md#weights)
+
+## Citation
+
+```bibtex
+@misc{zhang2026improvinghybridattentionefficient,
+  title = {Improving Hybrid Attention for Efficient Autoregressive Video Generation},
+  author = {Liuzhou Zhang and Disen Lan and Harold Haodong Chen and Yuanlei Wang and Jingwen Wu and
+            Kexu Cheng and Zhenhao Zhang and Haoqin Hong and Xinye Li and Harry Yang},
+  year = {2026},
+  eprint = {2612.13428},
+  archivePrefix = {arXiv},
+  primaryClass = {cs.CV},
+  url = {https://arxiv.org/abs/2612.13428}
+}
+```
 
 ## Contact
 
