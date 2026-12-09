@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="147" height="30" viewBox="0 0 147 30" role="img" aria-label="arXiv 2612.13428">
+  <title>arXiv 2612.13428</title>
+  <style>
+    .surface { fill: #285e40; stroke: #336e4d; }
+    .label { fill: #ffffff; }
+    .icon { stroke: #ffffff; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #285e40; stroke: #6e9e7b; }
+      .label { fill: #ffffff; }
+      .icon { stroke: #ffffff; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="146" height="29" rx="6"/>
+  <g class="icon" transform="translate(11 6.5)" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 1.5h7l3 3v11H4zM10.5 1.5V5H14M6.5 8h5M6.5 11h5"/></g>
+  <text class="label" x="35" y="19.5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">arXiv 2612.13428</text>
+</svg>

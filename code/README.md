@@ -4,7 +4,11 @@
 
 Liuzhou Zhang, Disen Lan, Harold Haodong Chen, Yuanlei Wang, Jingwen Wu, Kexu Cheng, Zhenhao Zhang, Haoqin Hong, Xinye Li, Harry Yang
 
-**[arXiv:2612.13428](https://arxiv.org/abs/2612.13428)** · **[Project Website](https://2en1th2.github.io/video-hybrid-attention/)** · [BibTeX](../README.md#citation)
+<p>
+  <a href="https://arxiv.org/abs/2612.13428"><img src="../assets/links/paper.svg" alt="arXiv:2612.13428" height="30"></a>
+  <a href="https://2en1th2.github.io/video-hybrid-attention/"><img src="../assets/links/project.svg" alt="Project Website" height="30"></a>
+  <a href="../README.md#citation"><img src="../assets/links/bibtex.svg" alt="BibTeX" height="30"></a>
+</p>
 
 To train a VHA model and generate a video with it, start with the [experiment training guide](experiments/README.md). It covers candidate attention training, fixed-budget layer selection and distillation of the selected layers. The resulting Stage 2 checkpoint loads directly in the [video generator](inference/README.md).
 

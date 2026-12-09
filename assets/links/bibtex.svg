@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="84" height="30" viewBox="0 0 84 30" role="img" aria-label="BibTeX">
+  <title>BibTeX</title>
+  <style>
+    .surface { fill: #f4f7f3; stroke: #c2d0c2; }
+    .label { fill: #244735; }
+    .icon { stroke: #244735; }
+    @media (prefers-color-scheme: dark) {
+      .surface { fill: #23372b; stroke: #506c58; }
+      .label { fill: #e6f1e5; }
+      .icon { stroke: #e6f1e5; }
+    }
+  </style>
+  <rect class="surface" x=".5" y=".5" width="83" height="29" rx="6"/>
+  <g class="icon" transform="translate(11 6.5)" fill="none" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M6.3 2h-1c-1.5 0-1.9.8-1.9 2.2v1.6c0 1.6-.4 2.3-1.9 2.7 1.5.4 1.9 1.1 1.9 2.7v1.6c0 1.4.4 2.2 1.9 2.2h1m4.4-13h1c1.5 0 1.9.8 1.9 2.2v1.6c0 1.6.4 2.3 1.9 2.7-1.5.4-1.9 1.1-1.9 2.7v1.6c0 1.4-.4 2.2-1.9 2.2h-1"/></g>
+  <text class="label" x="35" y="19.5" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="13" font-weight="600">BibTeX</text>
+</svg>

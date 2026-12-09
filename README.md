@@ -7,12 +7,11 @@
   HKUST · FDU · SYSU · NJNU · UCAS · THU · USTC · CUHK<br>
   <sub>* Equal contribution · † Project lead · ‡ Corresponding author</sub>
 </p>
-<h3 align="center">
-  <a href="https://arxiv.org/abs/2612.13428">arXiv:2612.13428</a> ·
-  <a href="https://2en1th2.github.io/video-hybrid-attention/">Project Website</a> ·
-  <a href="code/">Code</a> ·
-  <a href="#citation">BibTeX</a>
-</h3>
+<p align="center">
+  <a href="https://arxiv.org/abs/2612.13428"><img src="assets/links/paper.svg" alt="arXiv:2612.13428" height="30"></a>
+  <a href="https://2en1th2.github.io/video-hybrid-attention/"><img src="assets/links/project.svg" alt="Project Website" height="30"></a>
+  <a href="code/"><img src="assets/links/code.svg" alt="Code" height="30"></a>&nbsp;<a href="#citation"><img src="assets/links/bibtex.svg" alt="BibTeX" height="30"></a>
+</p>
 
 **Video Hybrid Attention (VHA)** combines local attention with a compact memory of earlier frames. Discrete Layer Selection (DLS) learns which layers of a pretrained video generator can use this memory. With half the attention layers replaced, VHA preserves teacher-level quality on VBench Short and Long. [Watch the video comparisons](https://2en1th2.github.io/video-hybrid-attention/#comparisons).
 
